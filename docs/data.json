@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T15:22:35.718Z",
+    "generatedAt": "2026-11-29T15:24:56.352Z",
     "storefrontOk": true,
     "rsiOk": true,
     "shipMatrixOk": true,
@@ -1888,7 +1888,7 @@
       "size": "Medium",
       "scu": 192,
       "description": "As it does with all its industrial concerns, Argo takes cargo transport very seriously, on every scale. The RAFT is no exception, able to carry a total hauling capacity of 192 SCU. Perfect for…",
-      "padType": "S"
+      "padType": "M"
     },
     {
       "name": "Argo SRV",
