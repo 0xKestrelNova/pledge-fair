@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T15:24:56.352Z",
+    "generatedAt": "2026-12-02T01:58:51.093Z",
     "storefrontOk": true,
     "rsiOk": true,
     "shipMatrixOk": true,
@@ -4724,7 +4724,7 @@
     {
       "name": "RSI Constellation Mk IV Phoenix",
       "pledge": 350,
-      "available": true,
+      "available": false,
       "packageOnly": false,
       "packName": null,
       "packConcierge": false,
