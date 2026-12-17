@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T16:59:39.442Z",
+    "generatedAt": "2026-12-17T12:48:05.458Z",
     "storefrontOk": true,
     "rsiOk": true,
     "shipMatrixOk": true,
@@ -4416,6 +4416,25 @@
       "scu": 0,
       "description": "If you want to get from point A to point B as quickly as possible and with as much style as possible then ORIGIN's M50 is for you. Featuring supercharged engines that counter a tiny weapons loadout…",
       "padType": "XS"
+    },
+    {
+      "name": "Origin M60",
+      "pledge": 110,
+      "available": true,
+      "packageOnly": false,
+      "packName": null,
+      "packConcierge": false,
+      "concept": false,
+      "wikiUrl": "https://starcitizen.tools/M60",
+      "auec": null,
+      "loc": null,
+      "ratio": null,
+      "imageUrl": "https://cdn.uexcorp.space/uid651/resources/vehicles/296/1c66a93ef574e38ecfa7ef71575c9a59db90ac0c.jpg",
+      "manufacturer": "Origin Jumpworks",
+      "size": "Small",
+      "scu": 0,
+      "description": "Origin’s revered Light Fighter continues its forward momentum in both speed and legacy. An updated loadout, specialized armor, Grade B components, and uncompromising speed ensure the M60 upholds its…",
+      "padType": "S"
     },
     {
       "name": "Origin M80",
