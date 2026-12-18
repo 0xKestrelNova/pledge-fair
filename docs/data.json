@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T12:48:05.458Z",
+    "generatedAt": "2026-12-18T12:26:39.781Z",
     "storefrontOk": true,
     "rsiOk": true,
     "shipMatrixOk": true,
@@ -1317,7 +1317,7 @@
       "manufacturer": "Anvil Aerospace",
       "size": null,
       "scu": 0,
-      "description": "Built on Anvil’s popular Atlas Platform, the Centurion presents a tactical solution for short-range anti-aircraft operations. Dominate any combat zone by assuring immediate threats from above are…",
+      "description": "Built on Anvil’s popular Atlas Platform, the HM6 Centurion presents a tactical solution for short-range anti-aircraft operations. Dominate any combat zone by assuring immediate threats from above are…",
       "padType": "S"
     },
     {
@@ -1336,7 +1336,7 @@
       "manufacturer": "Anvil Aerospace",
       "size": null,
       "scu": 0,
-      "description": "Built on Anvil’s robust Atlas Platform, the same chassis used for their devastating Ballista air defense system, the Spartan takes armored personal transport to the next level. A fully armored hold…",
+      "description": "Built on Anvil’s robust Atlas Platform, the same chassis used for their devastating Ballista air defense system, the HM6 Spartan takes armored personal transport to the next level. A fully armored…",
       "padType": "S"
     },
     {
