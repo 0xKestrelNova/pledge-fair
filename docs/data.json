@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T11:55:36.954Z",
+    "generatedAt": "2026-12-21T14:52:08.707Z",
     "storefrontOk": true,
     "rsiOk": true,
     "shipMatrixOk": true,
@@ -4065,9 +4065,9 @@
       "packConcierge": true,
       "concept": false,
       "wikiUrl": "https://starcitizen.tools/Starlancer_TAC",
-      "auec": 13381200,
+      "auec": 12712100,
       "loc": "New Deal Lorville",
-      "ratio": 35683.2,
+      "ratio": 33898.93,
       "imageUrl": "https://cdn.uexcorp.space/vehicles/241/cover/7bfa745e8992052666662f4a60fc67691b5c0601.jpg",
       "manufacturer": "Musashi Industrial and Starflight Concern",
       "size": "Large",
