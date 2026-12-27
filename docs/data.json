@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T12:47:57.882Z",
+    "generatedAt": "2026-12-27T12:59:01.315Z",
     "storefrontOk": true,
     "rsiOk": true,
     "shipMatrixOk": true,
@@ -1815,6 +1815,25 @@
       "padType": null
     },
     {
+      "name": "Argo MPUV",
+      "pledge": 40,
+      "available": false,
+      "packageOnly": false,
+      "packName": null,
+      "packConcierge": false,
+      "concept": false,
+      "wikiUrl": "https://starcitizen.tools/MPUV",
+      "auec": null,
+      "loc": null,
+      "ratio": null,
+      "imageUrl": "https://cdn.uexcorp.space/vehicles/227/cover/59132f09780aec9573affc077012f9c0a06baf4f.jpg",
+      "manufacturer": "Argo Astronautics",
+      "size": "Small",
+      "scu": 16,
+      "description": "The ARGO Astronautics MPUV is a modular platform dedicated to moving people, cargo and large-scale equipment using front and rear dual tractor beams. By utilizing different modules, the MPUV becomes…",
+      "padType": "XS"
+    },
+    {
       "name": "Argo MPUV Cargo",
       "pledge": 35,
       "available": false,
@@ -1849,25 +1868,6 @@
       "manufacturer": "Argo Astronautics",
       "size": null,
       "scu": 0,
-      "description": null,
-      "padType": "XS"
-    },
-    {
-      "name": "Argo MPUV Tractor",
-      "pledge": 40,
-      "available": false,
-      "packageOnly": true,
-      "packName": "Golem Duo Pack",
-      "packConcierge": false,
-      "concept": false,
-      "wikiUrl": "https://starcitizen.tools/MPUV_Tractor",
-      "auec": null,
-      "loc": null,
-      "ratio": null,
-      "imageUrl": "https://cdn.uexcorp.space/vehicles/227/cover/59132f09780aec9573affc077012f9c0a06baf4f.jpg",
-      "manufacturer": "Argo Astronautics",
-      "size": null,
-      "scu": 16,
       "description": null,
       "padType": "XS"
     },
